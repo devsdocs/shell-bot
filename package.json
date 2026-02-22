@@ -21,7 +21,7 @@
   },
   "optionalDependencies": {
     "https-proxy-agent": "^5.0.0",
-    "socks-proxy-agent": "^4.0.1"
+    "socks-proxy-agent": "^8.0.5"
   },
   "bugs": {
     "url": "https://github.com/botgram/shell-bot/issues"
